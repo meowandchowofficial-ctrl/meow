@@ -1,0 +1,825 @@
+
+> meow-chow@1.0.0 dev
+> next dev -p 3005
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3005
+- Network:       http://192.168.1.5:3005
+✓ Ready in 8.3s
+
+ GET / 200 in 10.5s (next.js: 4.1s, application-code: 6.4s)
+ GET / 200 in 4.1s (next.js: 153ms, application-code: 4.0s)
+✓ Compiled in 3.4s
+ GET / 200 in 3.3s (next.js: 1315ms, application-code: 2.0s)
+ GET / 200 in 1060ms (next.js: 80ms, application-code: 981ms)
+ GET / 200 in 483ms (next.js: 49ms, application-code: 434ms)
+✓ Compiled in 1595ms
+ GET / 200 in 1050ms (next.js: 483ms, application-code: 567ms)
+✓ Compiled in 561ms
+ GET / 200 in 765ms (next.js: 300ms, application-code: 465ms)
+ GET / 200 in 1989ms (next.js: 20ms, application-code: 1969ms)
+ GET / 200 in 2.3s (next.js: 71ms, application-code: 2.2s)
+ GET / 200 in 53ms (next.js: 17ms, application-code: 36ms)
+ GET / 200 in 3.4s (next.js: 40ms, application-code: 3.4s)
+ GET / 200 in 594ms (next.js: 11ms, application-code: 583ms)
+✓ Compiled in 4.8s
+✓ Compiled in 4s
+ GET / 200 in 9.0s (next.js: 1416ms, application-code: 7.6s)
+ GET / 200 in 6.3s (next.js: 202ms, application-code: 6.1s)
+ GET / 200 in 6.2s (next.js: 795ms, application-code: 5.5s)
+ GET / 200 in 4.8s (next.js: 89ms, application-code: 4.7s)
+ GET / 200 in 4.8s (next.js: 672ms, application-code: 4.1s)
+ GET / 200 in 4.8s (next.js: 1718ms, application-code: 3.1s)
+ GET / 200 in 4.8s (next.js: 1390ms, application-code: 3.4s)
+ GET / 200 in 4.8s (next.js: 1039ms, application-code: 3.8s)
+ GET / 200 in 2.6s (next.js: 77ms, application-code: 2.6s)
+ GET / 200 in 2.6s (next.js: 967ms, application-code: 1665ms)
+ GET / 200 in 2.6s (next.js: 533ms, application-code: 2.1s)
+ GET / 200 in 2.7s (next.js: 1653ms, application-code: 998ms)
+ GET / 200 in 4.1s (next.js: 66ms, application-code: 4.1s)
+ GET / 200 in 6.5s (next.js: 33ms, application-code: 6.4s)
+ GET / 200 in 842ms (next.js: 15ms, application-code: 827ms)
+ GET / 200 in 77ms (next.js: 31ms, application-code: 46ms)
+ GET / 200 in 69ms (next.js: 18ms, application-code: 51ms)
+ GET / 200 in 45ms (next.js: 16ms, application-code: 29ms)
+ GET / 200 in 47ms (next.js: 16ms, application-code: 31ms)
+ GET / 200 in 26ms (next.js: 8ms, application-code: 18ms)
+✓ Compiled in 3.9s
+ GET / 200 in 4.7s (next.js: 2.4s, application-code: 2.3s)
+ GET / 200 in 980ms (next.js: 107ms, application-code: 873ms)
+ GET / 200 in 1658ms (next.js: 7ms, application-code: 1651ms)
+ GET / 200 in 422ms (next.js: 11ms, application-code: 411ms)
+ GET / 200 in 445ms (next.js: 8ms, application-code: 436ms)
+ GET / 200 in 4.8s (next.js: 36ms, application-code: 4.8s)
+ GET / 200 in 4.9s (next.js: 175ms, application-code: 4.7s)
+ GET / 200 in 2.2s (next.js: 37ms, application-code: 2.1s)
+✓ Compiled in 6s
+ GET / 200 in 12.1s (next.js: 4.6s, application-code: 7.5s)
+ GET / 200 in 4.8s (next.js: 446ms, application-code: 4.3s)
+ GET / 200 in 4.8s (next.js: 939ms, application-code: 3.8s)
+ GET / 200 in 4.7s (next.js: 1429ms, application-code: 3.3s)
+ GET / 200 in 2.8s (next.js: 105ms, application-code: 2.7s)
+ GET / 200 in 1175ms (next.js: 84ms, application-code: 1091ms)
+✓ Compiled in 3.3s
+ GET / 200 in 4.9s (next.js: 1571ms, application-code: 3.4s)
+ GET / 200 in 4.9s (next.js: 966ms, application-code: 4.0s)
+ GET / 200 in 4.9s (next.js: 1976ms, application-code: 3.0s)
+ GET / 200 in 2.0s (next.js: 78ms, application-code: 1931ms)
+ GET / 200 in 2.0s (next.js: 657ms, application-code: 1350ms)
+ GET / 200 in 787ms (next.js: 34ms, application-code: 753ms)
+ GET / 200 in 9.3s (next.js: 1165ms, application-code: 8.2s)
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+✓ Compiled in 1202ms
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+○ Compiling /_error ...
+ GET / 500 in 7.4s (next.js: 6.3s, application-code: 1089ms)
+ GET / 500 in 7.4s (next.js: 7.1s, application-code: 291ms)
+ GET / 500 in 7.4s (next.js: 7.1s, application-code: 246ms)
+ GET / 500 in 7.4s (next.js: 7.2s, application-code: 199ms)
+ GET / 500 in 7.8s (next.js: 7.7s, application-code: 138ms)
+ GET / 500 in 7.4s (next.js: 7.3s, application-code: 94ms)
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET / 500 in 401ms (next.js: 188ms, application-code: 213ms)
+ GET / 500 in 395ms (next.js: 260ms, application-code: 135ms)
+ GET / 500 in 392ms (next.js: 318ms, application-code: 74ms)
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  [90m1 |[0m [36mimport[0m { [33mHero[0m } [36mfrom[0m [32m"@/components/sections/Hero"[0m;
+[31m[1m>[0m [90m2 |[0m [36mimport[0m { [33mBannerCarousel[0m } [36mfrom[0m [32m"@/components/sections/BannerCarousel"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m3 |[0m [36mimport[0m { [33mTrustBar[0m } [36mfrom[0m [32m"@/components/sections/TrustBar"[0m;
+  [90m4 |[0m [36mimport[0m { [33mFeaturedProducts[0m } [36mfrom[0m [32m"@/components/sections/FeaturedProducts"[0m;
+  [90m5 |[0m [36mimport[0m { [33mWhyChooseUs[0m } [36mfrom[0m [32m"@/components/sections/WhyChooseUs"[0m;
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET / 500 in 209ms (next.js: 97ms, application-code: 112ms)
+ GET / 500 in 329ms (next.js: 174ms, application-code: 155ms)
+[browser] Uncaught Error: ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at <unknown> (Error: (./src/app/page.tsx:2:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+✓ Compiled in 413ms
+ GET / 200 in 4.3s (next.js: 681ms, application-code: 3.6s)
+ GET / 200 in 4.3s (next.js: 989ms, application-code: 3.3s)
+ GET / 200 in 3.0s (next.js: 1754ms, application-code: 1218ms)
+ GET / 200 in 1249ms (next.js: 337ms, application-code: 913ms)
+ GET / 200 in 1361ms (next.js: 299ms, application-code: 1061ms)
+ GET / 200 in 4.8s (next.js: 1159ms, application-code: 3.6s)
+ GET / 200 in 566ms (next.js: 27ms, application-code: 539ms)
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./src/app/page.tsx:2:1
+Module not found: Can't resolve '@/components/sections/BannerCarousel'
+  1 | import { Hero } from "@/components/sections/Hero";
+> 2 | import { BannerCarousel } from "@/components/sections/BannerCarousel";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import { TrustBar } from "@/components/sections/TrustBar";
+  4 | import { FeaturedProducts } from "@/components/sections/FeaturedProducts";
+  5 | import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
+
+Import map: aliased to relative './src/components/sections/BannerCarousel' inside of [project]/
+
+https://nextjs.org/docs/messages/module-not-found 
+ GET / 200 in 139ms (next.js: 36ms, application-code: 103ms)
+✓ Compiled in 172ms
+ GET / 200 in 420ms (next.js: 191ms, application-code: 229ms)
+ GET / 200 in 120ms (next.js: 12ms, application-code: 108ms)
+ GET / 200 in 1826ms (next.js: 16ms, application-code: 1811ms)
+ GET / 200 in 1507ms (next.js: 35ms, application-code: 1472ms)
+ GET / 200 in 831ms (next.js: 12ms, application-code: 819ms)
+ GET / 200 in 52ms (next.js: 15ms, application-code: 36ms)
+ GET / 200 in 131ms (next.js: 17ms, application-code: 113ms)
+ GET / 200 in 42ms (next.js: 13ms, application-code: 29ms)
+ GET / 200 in 113ms (next.js: 11ms, application-code: 101ms)
+ GET / 200 in 498ms (next.js: 10ms, application-code: 487ms)
+✓ Compiled in 791ms
+ GET / 200 in 2.1s (next.js: 1476ms, application-code: 635ms)
+ GET / 200 in 2.1s (next.js: 1845ms, application-code: 252ms)
+ GET / 200 in 3.1s (next.js: 32ms, application-code: 3.0s)
+ GET / 200 in 400ms (next.js: 9ms, application-code: 391ms)
+ GET / 200 in 911ms (next.js: 12ms, application-code: 899ms)
+ GET / 200 in 47ms (next.js: 14ms, application-code: 33ms)
+ GET / 200 in 85ms (next.js: 10ms, application-code: 74ms)
+ GET / 200 in 35ms (next.js: 11ms, application-code: 24ms)
+ GET / 200 in 80ms (next.js: 10ms, application-code: 70ms)
+ GET / 200 in 36ms (next.js: 12ms, application-code: 24ms)
+ GET / 200 in 70ms (next.js: 9ms, application-code: 61ms)
+ GET / 200 in 34ms (next.js: 10ms, application-code: 24ms)
+ GET / 200 in 33ms (next.js: 13ms, application-code: 20ms)
+ GET / 200 in 33ms (next.js: 13ms, application-code: 20ms)
+✓ Compiled in 2.8s
+✓ Compiled in 2.1s
+✓ Compiled in 1298ms
+ GET / 200 in 5.9s (next.js: 1446ms, application-code: 4.5s)
+ GET / 200 in 3.4s (next.js: 776ms, application-code: 2.6s)
+ GET / 200 in 3.4s (next.js: 82ms, application-code: 3.3s)
+ GET / 200 in 2.3s (next.js: 58ms, application-code: 2.2s)
+ GET / 200 in 2.2s (next.js: 456ms, application-code: 1791ms)
+ GET / 200 in 1861ms (next.js: 396ms, application-code: 1465ms)
+ GET / 200 in 2.0s (next.js: 78ms, application-code: 1952ms)
+ GET / 200 in 2.0s (next.js: 608ms, application-code: 1429ms)
+ GET / 200 in 1248ms (next.js: 38ms, application-code: 1210ms)
+ GET / 200 in 1160ms (next.js: 26ms, application-code: 1134ms)
+ GET / 200 in 1165ms (next.js: 327ms, application-code: 838ms)
+ GET / 200 in 1182ms (next.js: 163ms, application-code: 1019ms)
+ GET / 200 in 4.2s (next.js: 18ms, application-code: 4.2s)
+ GET / 200 in 223ms (next.js: 13ms, application-code: 210ms)
+ GET / 200 in 426ms (next.js: 16ms, application-code: 410ms)
+ GET / 200 in 248ms (next.js: 14ms, application-code: 234ms)
+ GET / 200 in 658ms (next.js: 7ms, application-code: 651ms)
+ GET / 200 in 290ms (next.js: 6ms, application-code: 284ms)
+ GET / 200 in 534ms (next.js: 9ms, application-code: 526ms)
+ GET / 200 in 861ms (next.js: 14ms, application-code: 847ms)
+
+D:\PROJECTS\Meow>

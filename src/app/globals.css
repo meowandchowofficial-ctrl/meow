@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brown: #3b2416;
+  --color-brown-light: #5c3d2a;
+  --color-brown-dark: #2a1810;
+  --color-gold: #d59a2a;
+  --color-gold-light: #e8b84d;
+  --color-gold-dark: #b07d1f;
+  --color-cream: #faf7f2;
+  --color-beige: #f2e8d8;
+  --color-olive: #7b8b45;
+  --color-olive-light: #96a85a;
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-dm-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-gold) 30%, transparent);
+  color: var(--color-brown);
+}
+
+.premium-shadow {
+  box-shadow:
+    0 4px 24px -4px rgba(59, 36, 22, 0.08),
+    0 12px 48px -12px rgba(59, 36, 22, 0.12);
+}
+
+.premium-shadow-lg {
+  box-shadow:
+    0 8px 32px -8px rgba(59, 36, 22, 0.1),
+    0 24px 64px -16px rgba(59, 36, 22, 0.15);
+}
+
+.glass {
+  background: rgba(250, 247, 242, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(242, 232, 216, 0.6);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
