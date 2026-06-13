@@ -56,12 +56,12 @@ export function BannerCarousel() {
             className="relative block min-w-full"
             aria-label="Enquire on WhatsApp about Meow & Chow products"
           >
-            <div className="relative aspect-[4/3] w-full bg-beige/50 sm:aspect-[16/9] xl:aspect-[16/8]">
+            <div className="relative aspect-[3/2] w-full bg-beige/50">
               <Image
                 src={banner.src}
                 alt={banner.alt}
                 fill
-                className="object-contain object-center"
+                className="object-cover object-center"
                 sizes="100vw"
                 priority={index === 0}
               />
