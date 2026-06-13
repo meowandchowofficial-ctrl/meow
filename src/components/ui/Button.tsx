@@ -27,9 +27,9 @@ const variants: Record<ButtonVariant, string> = {
 };
 
 const sizes: Record<ButtonSize, string> = {
-  sm: "px-5 py-2.5 text-sm",
-  md: "px-7 py-3.5 text-sm",
-  lg: "px-9 py-4 text-base",
+  sm: "min-h-10 px-5 py-2.5 text-sm",
+  md: "min-h-11 px-6 py-3 text-sm sm:px-7 sm:py-3.5",
+  lg: "min-h-12 px-7 py-3.5 text-sm sm:px-9 sm:py-4 sm:text-base",
 };
 
 export function Button({
@@ -40,7 +40,7 @@ export function Button({
   className = "",
   onClick,
 }: ButtonProps) {
-  const classes = `inline-flex items-center justify-center gap-2 rounded-full font-medium tracking-wide transition-colors duration-300 ${variants[variant]} ${sizes[size]} ${className}`;
+  const classes = `inline-flex max-w-full items-center justify-center gap-2 rounded-full text-center font-medium leading-tight tracking-wide whitespace-normal transition-colors duration-300 ${variants[variant]} ${sizes[size]} ${className}`;
 
   if (href) {
     return (

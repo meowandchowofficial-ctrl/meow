@@ -28,7 +28,7 @@ export function TrustBar() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-40px" }}
-          className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-8"
+          className="grid grid-cols-2 gap-5 sm:grid-cols-3 sm:gap-6 lg:grid-cols-5 lg:gap-8"
         >
           {trustItems.map((item) => {
             const Icon = iconMap[item.icon];
@@ -36,12 +36,12 @@ export function TrustBar() {
               <motion.div
                 key={item.label}
                 variants={fadeUp}
-                className="flex flex-col items-center gap-3 text-center"
+                className="flex min-w-0 flex-col items-center gap-3 text-center"
               >
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-beige/80 text-gold">
                   <Icon className="h-5 w-5" strokeWidth={1.5} />
                 </div>
-                <span className="text-xs font-semibold tracking-wide text-brown sm:text-sm">
+                <span className="max-w-32 text-xs font-semibold tracking-wide text-brown sm:text-sm">
                   {item.label}
                 </span>
               </motion.div>

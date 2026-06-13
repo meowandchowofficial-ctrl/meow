@@ -21,18 +21,18 @@ const accentBg: Record<string, string> = {
 
 export function ProductHighlights() {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        <div className="mb-16 text-center">
+        <div className="mb-12 text-center sm:mb-16">
           <span className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
             In Detail
           </span>
-          <h2 className="mt-4 font-display text-3xl text-brown sm:text-4xl lg:text-5xl text-balance">
+          <h2 className="mt-4 font-display text-3xl text-brown text-balance sm:text-4xl lg:text-5xl">
             Crafted For Lasting Wellness
           </h2>
         </div>
 
-        <div className="flex flex-col gap-24 sm:gap-32">
+        <div className="flex flex-col gap-20 sm:gap-28 lg:gap-32">
           {products.map((product, index) => {
             const isReversed = index % 2 !== 0;
 
@@ -43,7 +43,7 @@ export function ProductHighlights() {
                 className="scroll-mt-28"
               >
                 <div
-                  className={`grid items-center gap-12 lg:grid-cols-2 lg:gap-20 ${
+                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-20 ${
                     isReversed ? "lg:[direction:rtl]" : ""
                   }`}
                 >
@@ -55,18 +55,18 @@ export function ProductHighlights() {
                     className={`relative ${isReversed ? "lg:[direction:ltr]" : ""}`}
                   >
                     <div
-                      className={`absolute -inset-4 rounded-[2.5rem] bg-gradient-to-br ${accentBg[product.accent]} opacity-60`}
+                      className={`absolute -inset-3 rounded-3xl bg-gradient-to-br ${accentBg[product.accent]} opacity-60 sm:-inset-4 sm:rounded-[2.5rem]`}
                     />
-                    <div className="premium-shadow-lg relative overflow-hidden rounded-[2rem] border border-beige bg-white p-6 sm:p-8">
+                    <div className="premium-shadow-lg relative overflow-hidden rounded-3xl border border-beige bg-white p-4 sm:rounded-[2rem] sm:p-8">
                       <Image
                         src={product.image}
                         alt={product.name}
                         width={700}
                         height={500}
-                        className="h-auto w-full rounded-xl object-contain"
+                        className="mx-auto h-auto max-h-[420px] w-full rounded-xl object-contain"
                       />
                     </div>
-                    <div className="absolute -bottom-4 left-8 rounded-2xl bg-brown px-5 py-3 text-cream sm:left-12">
+                    <div className="absolute -bottom-4 left-4 max-w-[calc(100%-2rem)] rounded-2xl bg-brown px-4 py-3 text-cream sm:left-12 sm:px-5">
                       <span className="text-xs tracking-wider text-gold uppercase">
                         {product.category}
                       </span>
@@ -83,7 +83,7 @@ export function ProductHighlights() {
                     <span className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
                       {product.volume}
                     </span>
-                    <h3 className="mt-3 font-display text-3xl text-brown sm:text-4xl">
+                    <h3 className="mt-3 font-display text-3xl text-brown text-balance sm:text-4xl">
                       {product.name}
                     </h3>
                     <p className="mt-5 text-base leading-relaxed text-brown-light/80">
@@ -108,7 +108,7 @@ export function ProductHighlights() {
                         href={getWhatsAppProductUrl(product)}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-3.5 text-sm font-semibold tracking-wide text-white shadow-lg shadow-[#25D366]/20 transition-colors hover:bg-[#1fb85a]"
+                        className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-7 py-3.5 text-center text-sm font-semibold tracking-wide text-white shadow-lg shadow-[#25D366]/20 transition-colors hover:bg-[#1fb85a] sm:w-auto"
                       >
                         <MessageCircle className="h-4 w-4" />
                         Buy on WhatsApp

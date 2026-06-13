@@ -36,7 +36,7 @@ export function FeaturedProducts() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-60px" }}
-          className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-12 grid gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
         >
           {products.map((product) => (
             <motion.article
@@ -45,24 +45,24 @@ export function FeaturedProducts() {
               className="group"
             >
               <div
-                className={`premium-shadow flex h-full flex-col overflow-hidden rounded-3xl border border-beige bg-white transition-all duration-500 hover:-translate-y-1 hover:shadow-xl ${accentStyles[product.accent]}`}
+                className={`premium-shadow flex h-full flex-col overflow-hidden rounded-2xl border border-beige bg-white transition-all duration-500 hover:-translate-y-1 hover:shadow-xl sm:rounded-3xl ${accentStyles[product.accent]}`}
               >
                 <Link href={`#${product.slug}`} className="block">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-b from-beige/40 to-cream p-6">
+                  <div className="relative aspect-[5/4] overflow-hidden bg-gradient-to-b from-beige/40 to-cream p-4 sm:aspect-[4/3] sm:p-6">
                     <Image
                       src={product.image}
                       alt={product.name}
                       fill
                       className="object-contain p-4 transition-transform duration-700 group-hover:scale-105"
-                      sizes="(max-width: 768px) 100vw, 25vw"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
                     />
-                    <div className="absolute top-4 right-4 rounded-full bg-brown/90 px-3 py-1 text-[10px] font-semibold tracking-wider text-cream uppercase">
+                    <div className="absolute top-3 right-3 rounded-full bg-brown/90 px-3 py-1 text-[10px] font-semibold tracking-wider text-cream uppercase sm:top-4 sm:right-4">
                       {product.volume}
                     </div>
                   </div>
                 </Link>
 
-                <div className="flex flex-1 flex-col p-6">
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
                   <span className="text-[10px] font-semibold tracking-[0.15em] text-gold uppercase">
                     {product.category}
                   </span>
@@ -77,7 +77,7 @@ export function FeaturedProducts() {
                       href={getWhatsAppProductUrl(product)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1fb85a]"
+                      className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-4 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-[#1fb85a]"
                     >
                       <MessageCircle className="h-4 w-4" />
                       Buy on WhatsApp

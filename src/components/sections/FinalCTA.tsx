@@ -7,14 +7,14 @@ import { fadeUp, staggerContainer } from "@/lib/animations";
 
 export function FinalCTA() {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-60px" }}
-          className="relative overflow-hidden rounded-[2.5rem] bg-brown px-8 py-16 text-center sm:px-16 sm:py-24"
+          className="relative overflow-hidden rounded-3xl bg-brown px-5 py-14 text-center sm:rounded-[2.5rem] sm:px-16 sm:py-24"
         >
           <div className="absolute top-0 right-0 h-64 w-64 rounded-full bg-gold/10 blur-3xl" />
           <div className="absolute bottom-0 left-0 h-48 w-48 rounded-full bg-olive/10 blur-3xl" />
@@ -30,7 +30,7 @@ export function FinalCTA() {
 
             <motion.h2
               variants={fadeUp}
-              className="mt-4 font-display text-3xl leading-tight text-cream sm:text-4xl lg:text-5xl text-balance"
+              className="mt-4 font-display text-3xl leading-tight text-cream text-balance sm:text-4xl lg:text-5xl"
             >
               Give Your Pets
               <br />
@@ -46,7 +46,7 @@ export function FinalCTA() {
             </motion.p>
 
             <motion.div variants={fadeUp} className="mt-10">
-              <Button href="#products" variant="secondary" size="lg">
+              <Button href="#products" variant="secondary" size="lg" className="w-full sm:w-auto">
                 Explore Products
                 <ArrowRight className="h-4 w-4" />
               </Button>

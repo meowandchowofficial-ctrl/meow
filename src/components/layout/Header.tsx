@@ -28,17 +28,21 @@ export function Header() {
   return (
     <header
       className={`fixed top-0 right-0 left-0 z-50 transition-all duration-500 ${
-        scrolled ? "glass premium-shadow py-3" : "bg-transparent py-5"
+        scrolled ? "glass premium-shadow py-3" : "bg-transparent py-4 sm:py-5"
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8">
-        <Link href="/" className="relative z-10 flex items-center gap-3">
+        <Link
+          href="/"
+          className="relative z-50 flex min-w-0 items-center gap-3"
+          onClick={() => setMobileOpen(false)}
+        >
           <Image
             src="/images/logo.webp"
             alt="Meow & Chow"
             width={52}
             height={52}
-            className="h-11 w-11 rounded-full object-cover sm:h-13 sm:w-13"
+            className="h-10 w-10 shrink-0 rounded-full object-cover sm:h-13 sm:w-13"
             priority
           />
           <div className="hidden sm:block">
@@ -77,9 +81,10 @@ export function Header() {
         </div>
 
         <button
-          className="relative z-10 rounded-full p-2 text-brown lg:hidden"
+          className="relative z-50 rounded-full bg-cream/70 p-2 text-brown backdrop-blur lg:hidden"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
         >
           {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
@@ -92,7 +97,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 top-0 z-40 flex flex-col bg-cream px-5 pt-24 pb-8 lg:hidden"
+            className="fixed inset-0 z-40 flex min-h-dvh flex-col overflow-y-auto bg-cream px-5 pt-24 pb-8 lg:hidden"
           >
             <nav className="flex flex-col gap-1">
               {navLinks.map((link, i) => (

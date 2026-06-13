@@ -42,7 +42,7 @@ export function BannerCarousel() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden bg-cream pt-20 sm:pt-24">
+    <section className="relative overflow-hidden bg-cream pt-16 sm:pt-20 lg:pt-24">
       <div
         className="flex transition-transform duration-700 ease-out"
         style={{ transform: `translateX(-${active * 100}%)` }}
@@ -56,22 +56,21 @@ export function BannerCarousel() {
             className="relative block min-w-full"
             aria-label="Enquire on WhatsApp about Meow & Chow products"
           >
-            <div className="relative aspect-[3/2] w-full sm:aspect-[16/8] lg:aspect-[16/9] xl:aspect-[3/2] 2xl:aspect-[16/9]">
+            <div className="relative aspect-[4/3] w-full bg-beige/50 sm:aspect-[16/9] xl:aspect-[16/8]">
               <Image
                 src={banner.src}
                 alt={banner.alt}
                 fill
-                className="object-cover object-center"
+                className="object-contain object-center"
                 sizes="100vw"
                 priority={index === 0}
-                loading={index === 0 ? undefined : "eager"}
               />
             </div>
           </a>
         ))}
       </div>
 
-      <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2 rounded-full bg-white/55 px-3 py-2 backdrop-blur">
+      <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-2 rounded-full bg-white/65 px-3 py-2 backdrop-blur sm:bottom-4">
         {banners.map((banner, index) => (
           <button
             key={banner.src}
